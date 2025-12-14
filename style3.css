@@ -1,0 +1,51 @@
+body {
+    background-color: #f5f5f5;
+}
+
+.contact-box {
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+/* Sol hissə */
+.contact-title {
+    color: #f4a000;
+    font-weight: bold;
+    margin-bottom: 25px;
+}
+
+.info-icon {
+    color: #f4a000;
+    font-size: 20px;
+    margin-right: 10px;
+}
+
+/* Form */
+.form-control {
+    background-color: #eee;
+    border: none;
+    border-radius: 6px;
+}
+
+.text-end .btn-send {
+    background-color: #f4a000;
+    color: white;
+    border-radius: 25px;
+    padding: 10px 40px;
+}
+
+.text-end .btn-send:hover {
+    background-color: #e39400;
+}
+
+/* Mobil düzəlişlər */
+@media (max-width: 768px) {
+    .contact-box {
+        padding: 20px;
+    }
+
+    .btn-send {
+        width: 100%;
+    }
+}

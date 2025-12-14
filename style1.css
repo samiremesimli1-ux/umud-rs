@@ -1,0 +1,33 @@
+body {
+    padding: 10px;
+}
+.carousel-inner{
+    border-radius: 10px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.3);
+}
+.txt a{
+    text-decoration: none;
+    color: white;
+}
+
+.txt{
+    padding: 5px;
+    border: 2px solid orange;
+    border-radius: 5px;
+    background-color: orange;
+     flex: 1 1 calc(33.333% - 20px);
+}
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+.card :hover{
+    background-color: black;
+}
+@media screen and (max-width: 768px) {
+    .card {
+        flex: 1 1 100%; 
+    }
+}
